@@ -25,7 +25,6 @@ A Windows desktop app for running up to 6 Roblox sessions at the same time, each
 Grab the latest build from the [Releases](../../releases) page:
 
 - `RobMulti.exe` — standalone build.
-- `RobMulti-Portable.zip` — same app, with its settings folder next to the executable so you can carry it on a USB drive or move it between folders without losing your preferences.
 - `RobMulti-source.zip` — the C# source, if you'd rather read or build it yourself.
 
 ## Running it
@@ -77,7 +76,6 @@ Add the license you want this project to use here (for example, MIT) before publ
 Vào mục [Releases](../../releases) để lấy bản mới nhất:
 
 - `RobMulti.exe` — bản chạy độc lập.
-- `RobMulti-Portable.zip` — cùng một app, nhưng thư mục cài đặt nằm cạnh file exe, mang theo bằng USB hoặc đổi chỗ thư mục mà không mất cấu hình.
 - `RobMulti-source.zip` — mã nguồn C#, nếu bạn muốn tự đọc hoặc tự build.
 
 ## Cách chạy
